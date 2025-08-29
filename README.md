@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Patience Madzivire
 
 <!--
 **PatienceMadzivire/PatienceMadzivire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 👋 Hi, I'm Patience Madzivire
+
 
 ## 💡 About Me
 I'm a passionate data science graduate with a focus on machine learning. I love building things that solve real-world problems and I'm always eager to learn new technologies.
