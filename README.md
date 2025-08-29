@@ -14,3 +14,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# 👋 Hi, I'm Patience Madzivire
+
+## 💡 About Me
+I'm a passionate data science graduate with a focus on machine learning. I love building things that solve real-world problems and I'm always eager to learn new technologies.
+
+## 🚀 Skills & Tools
+💻 Languages: Python
+
+📊 Machine Learning: Classification, Regression, Clustering
+
+📈 Visualization: Power BI,Tableau, Matplotlib, Seaborn, Plotly
+
+☁️ Platforms: Google Colab, GitHub, Streamlit
+
+## 🌟 Featured Projects
+
+[Telco ChurnPrediction]
+
+(https://github.com/PatienceMadzivire/Telco-Churn-Prediction-Project)
+
+## 📫 Connect With Me
+LinkedIn: [https://www.linkedin.com/in/patience-madzivire-mgwalima-29b55bb4/]
+
+
+
+
+
